@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Registo</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <style>
+        .form-box { max-width: 600px; margin: 40px auto; background: white; padding: 30px; border: 1px solid #ddd; }
+        .btn-custom { background: #d69c3a; color: white; border: none; padding: 10px 40px; font-weight: bold; }
+    </style>
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+        <div class="container">
+            <div class="navbar-nav">
+                <a class="nav-link" href="containers.html">Contentores</a>
+                <a class="nav-link" href="columns.html">Produtos</a>
+                <a class="nav-link active" href="form.html">Registo</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container form-box shadow-sm">
+        <h2 class="text-center mb-4">Formulário de Registo</h2>
+        <form>
+            <div class="row mb-3 align-items-center text-end">
+                <label class="col-sm-4 fw-bold">Primeiro Nome</label>
+                <div class="col-sm-8"><input type="text" class="form-control" placeholder="Nome"></div>
+            </div>
+            <div class="row mb-3 align-items-center text-end">
+                <label class="col-sm-4 fw-bold">Apelido</label>
+                <div class="col-sm-8"><input type="text" class="form-control" placeholder="Apelido"></div>
+            </div>
+            <div class="row mb-3 align-items-center text-end">
+                <label class="col-sm-4 fw-bold">E-Mail</label>
+                <div class="col-sm-8"><input type="email" class="form-control" placeholder="email@dominio.pt"></div>
+            </div>
+            <div class="row mb-4 align-items-center text-end">
+                <label class="col-sm-4 fw-bold">Telefone</label>
+                <div class="col-sm-8"><input type="text" class="form-control" placeholder="+351"></div>
+            </div>
+            <div class="text-center">
+                <button type="submit" class="btn btn-custom">SUBMETER ✈</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
