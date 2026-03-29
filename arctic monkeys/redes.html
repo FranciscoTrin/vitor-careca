@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media & Streaming - Arctic Monkeys</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { background-color: #E0CAB4; font-family: 'Poppins', sans-serif; color: #1a1a1a; }
+        .navbar { background-color: rgba(0,0,0,0.05); border-bottom: 1px solid rgba(0,0,0,0.1); margin-bottom: 30px; }
+        .nav-link { color: #000 !important; font-weight: 600; text-transform: uppercase; font-size: 0.9rem; }
+        .media-section { background: rgba(255, 255, 255, 0.1); padding: 30px; border-radius: 12px; margin-bottom: 30px; }
+        .media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; }
+        .media-link { background: #fff; color: #000; text-decoration: none; padding: 20px; text-align: center; border-radius: 8px; transition: 0.3s; border: 1px solid rgba(0,0,0,0.05); }
+        .media-link:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); background: #f8f9fa; }
+        .media-link i { font-size: 2rem; display: block; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="historia_completa.html">História</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tour.html">Tour</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="redes.html">Media</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="media-section text-center">
+            <h2 class="fw-bold mb-4">Onde Ouvir</h2>
+            <div class="media-grid">
+                <a href="https://open.spotify.com/intl-pt/artist/7Ln80lUS6He07XvHI8qqHH" target="_blank" class="media-link">
+                    <i class="fab fa-spotify" style="color: #1DB954;"></i>
+                    <span>Spotify</span>
+                </a>
+                <a href="https://music.apple.com/pt/artist/arctic-monkeys/62820413" target="_blank" class="media-link">
+                    <i class="fab fa-apple" style="color: #000;"></i>
+                    <span>Apple Music</span>
+                </a>
+                <a href="https://www.deezer.com/pt/artist/1182" target="_blank" class="media-link">
+                    <i class="fab fa-deezer" style="color: #FF0000;"></i>
+                    <span>Deezer</span>
+                </a>
+                <a href="https://tidal.com/artist/3520710" target="_blank" class="media-link">
+                    <i class="fas fa-music" style="color: #000;"></i>
+                    <span>Tidal</span>
+                </a>
+                <a href="https://music.youtube.com/channel/UC-KTRBl9_6AX10-Y7IKwKdw" target="_blank" class="media-link">
+                    <i class="fab fa-youtube" style="color: #FF0000;"></i>
+                    <span>YT Music</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="media-section text-center">
+            <h2 class="fw-bold mb-4">Redes Oficiais</h2>
+            <div class="media-grid">
+                <a href="https://www.instagram.com/arcticmonkeys/" target="_blank" class="media-link">
+                    <i class="fab fa-instagram" style="color: #E1306C;"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="https://twitter.com/arcticmonkeys" target="_blank" class="media-link">
+                    <i class="fab fa-twitter" style="color: #1DA1F2;"></i>
+                    <span>Twitter / X</span>
+                </a>
+                <a href="https://www.facebook.com/ArcticMonkeys" target="_blank" class="media-link">
+                    <i class="fab fa-facebook-f" style="color: #4267B2;"></i>
+                    <span>Facebook</span>
+                </a>
+                <a href="https://www.youtube.com/user/ArcticMonkeys" target="_blank" class="media-link">
+                    <i class="fab fa-youtube" style="color: #FF0000;"></i>
+                    <span>YouTube Channel</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
